@@ -8,7 +8,7 @@ A revolutionary open source app that allows anyone to submit, read, reply to, an
 
 * Have something to say, and need a place to say it?
 * Want to respond to other people's ideas and opinions using text?
-* Enjoy troll comment sections? 
+* Enjoy trolling comment sections? 
 * Love providing positive feedback with the simple click of an up arrow?
 
 6f6273637572656c796e616d6564 Overflow has you covered!
