@@ -11,9 +11,16 @@ A revolutionary open source app that allows anyone to submit, read, reply to, an
 * Enjoy trolling comment sections? 
 * Love providing positive feedback with the simple click of an up arrow?
 
-6f6273637572656c796e616d6564 Overflow has you covered!
+## Imagine
 
-## Start Your Journey Here
+Jesper, marketing manager for Forgota, wanting to let the world know about about an exciting new forget-me-not product launch.
+Alyssa anticipating becoming Forgota's biggest fan. Dying to respond to the announcement with gushing remarks.
+Jameel wanting to take happy people down a notch. Spoiling anything positive with disparaging misinformation.
+Ema making the internet a safe place for forget-me-nots. Countering trolls with upvotes on all pro forget-me-not comments.
+
+Thankfully they all win with 6f6273637572656c796e616d6564 Overflow, where there is a little something for everyone!
+
+## Start Your Own Journey Here
 
 1. Download/clone
 2. Build
