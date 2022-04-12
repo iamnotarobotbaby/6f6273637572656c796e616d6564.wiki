@@ -14,11 +14,11 @@
 ## Imagine
 
 Jesper, marketing manager for Forgota, wanting to let the world know about about an exciting new forget-me-not product launch.
-Alyssa anticipating becoming Forgota's biggest fan. Dying to respond to the announcement with gushing remarks.
-Jameel wanting to take happy people down a notch. Spoiling anything positive with disparaging misinformation.
-Ema making the internet a safe place for forget-me-nots. Countering trolls with upvotes on all pro forget-me-not comments.
+Alyssa anticipates becoming the biggest fan of the next big thing. Dying to read new forget-me-not related announcements.
+Jameel takes forget-me-not startups down a notch for a living. Spoiling anything and everything with disparaging misinformation.
+Ema makes the internet a safe place for forget-me-nots. Countering trolls with upvotes on forget-me-not positive comments everywhere.
 
-Thankfully they all win with 6f6273637572656c796e616d6564 Overflow, where there is a little something for everyone!
+Thankfully they all can win with 6f6273637572656c796e616d6564 Overflow. 6fO has a little something for everyone!
 
 ## Start Your Own Journey Here
 
