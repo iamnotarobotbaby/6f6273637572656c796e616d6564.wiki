@@ -1,6 +1,6 @@
 # Intro
 
-6f6273637572656c796e616d6564 Overflow is a revolutionary open source app that allows anyone to submit, read, reply to, and upvote any comments they like. A paradigm shift in the way people communicate, collaborate, and express themselves. All on a single article page! 
+6f6273637572656c796e616d6564 Overflow (6fO) is a revolutionary open source app that allows anyone to submit, read, reply to, and upvote any comments they like. A paradigm shift in the way people communicate, collaborate, and express themselves. All on a single article page! 
 
 ![obscurelynamed](https://user-images.githubusercontent.com/103497587/163000565-e9762fbd-3123-4bf1-ba3c-156069f43cec.png)
 
